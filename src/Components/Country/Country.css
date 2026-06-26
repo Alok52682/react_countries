@@ -5,3 +5,12 @@
     border-radius: 10px;
     background-color: aliceblue;
 }
+
+.img {
+    width: 100%;
+    height: 160px;
+}
+
+.visited {
+    background-color: cornsilk;
+}
